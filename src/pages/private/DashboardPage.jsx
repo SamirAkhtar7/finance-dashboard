@@ -99,8 +99,14 @@ export default function DashboardPage() {
 
       <TransactionModal
         isOpen={modalOpen}
-        onClose={() => { setModalOpen(false); setPrefillTx(null); }}
-        onSave={(tx) => { handleSave(tx); setPrefillTx(null); }}
+        onClose={() => {
+          setModalOpen(false);
+          setPrefillTx(null);
+        }}
+        onSave={(tx) => {
+          handleSave(tx);
+          setPrefillTx(null);
+        }}
         initialTx={prefillTx ?? editingTx}
         title={editingTx ? "Edit Transaction" : "New Transaction"}
       />

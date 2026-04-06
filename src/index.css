@@ -1,0 +1,26 @@
+@import "tailwindcss/index.css";
+
+/* Smooth theme transition + fallback colors when dark class isn't picked up by some components */
+:root {
+  --app-bg: #ffffff;
+  --app-text: #0f172a;
+}
+.dark {
+  --app-bg: #0b1220;
+  --app-text: #f8fafc;
+}
+
+html {
+  background-color: var(--app-bg);
+  color: var(--app-text);
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+/* Smooth theme transition */
+html {
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
